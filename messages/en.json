@@ -394,5 +394,42 @@
     "accept": "Accept",
     "reject": "Decline",
     "settings": "Cookie preferences"
+  },
+  "listing": {
+    "metaTitle": "Used and nearly new cars for sale in Faro, Algarve",
+    "metaDescription": "Browse OTEN MOTORS stock: nearly new and used cars in Faro, Algarve, with real photos. Filter by make, price, mileage, year and fuel.",
+    "eyebrow": "Current stock",
+    "title": "Available vehicles",
+    "subtitle": "Search by text or use the filters. Every vehicle has real photos.",
+    "searchLabel": "Search vehicles",
+    "searchPlaceholder": "e.g. BMW, diesel, automatic…",
+    "searchButton": "Search",
+    "clearSearch": "Clear search",
+    "filters": "Filters",
+    "make": "Make",
+    "model": "Model",
+    "fuel": "Fuel",
+    "transmission": "Gearbox",
+    "body": "Body type",
+    "priceMax": "Price up to",
+    "kmMax": "Mileage up to",
+    "yearMin": "Year from",
+    "any": "Any",
+    "upTo": "Up to {value}",
+    "from": "From {year}",
+    "sort": "Sort by",
+    "sortOptions": {
+      "recommended": "Recommended",
+      "priceAsc": "Lowest price",
+      "priceDesc": "Highest price",
+      "kmAsc": "Lowest mileage",
+      "yearDesc": "Newest"
+    },
+    "reset": "Clear filters",
+    "results": "{count, plural, =0 {No vehicles} one {# vehicle available} other {# vehicles available}}",
+    "noResults": "There are no vehicles available with the selected filters.",
+    "noResultsHint": "Change your search or clear the filters. You can also ask us for a car: we will look for it.",
+    "suggestions": "Our available stock: you may like…",
+    "askUs": "Ask for a car on WhatsApp"
   }
 }

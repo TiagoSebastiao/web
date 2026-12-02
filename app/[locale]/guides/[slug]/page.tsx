@@ -291,7 +291,7 @@ export default async function GuidePage({ params }: Props) {
                         {content.cta.whatsapp}
                       </a>
                       <Link
-                        href="/#veiculos"
+                        href="/veiculos"
                         className="inline-flex h-14 items-center justify-center gap-2 rounded-full border border-white/40 px-7 text-sm font-bold text-white transition-colors hover:bg-white/10"
                       >
                         {content.cta.vehicles}

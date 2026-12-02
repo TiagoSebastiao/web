@@ -55,18 +55,21 @@ export function vehicleJsonLd(vehicle: Vehicle, locale: Locale) {
 }
 
 /**
- * Trilho de navegação (schema.org/BreadcrumbList): Início → viatura.
+ * Trilho de navegação (schema.org/BreadcrumbList): Início → Veículos → viatura.
  * O Google pode mostrá-lo no resultado da pesquisa em vez do URL.
  */
+const vehiclesLabel: Record<Locale, string> = { pt: "Veículos", en: "Vehicles", es: "Vehículos", fr: "Véhicules", de: "Fahrzeuge" }
+
 export function vehicleBreadcrumbJsonLd(vehicle: Vehicle, locale: Locale) {
   return {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: siteConfig.name, item: absoluteUrl(localizedPath(locale, "/")) },
+      { "@type": "ListItem", position: 2, name: vehiclesLabel[locale], item: absoluteUrl(localizedPath(locale, "/veiculos")) },
       {
         "@type": "ListItem",
-        position: 2,
+        position: 3,
         name: `${vehicleName(vehicle)} ${vehicle.year}`,
         item: absoluteUrl(localizedPath(locale, `/veiculo/${vehicle.id}`)),
       },

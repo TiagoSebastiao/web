@@ -394,5 +394,42 @@
     "accept": "Aceitar",
     "reject": "Recusar",
     "settings": "Preferências de cookies"
+  },
+  "listing": {
+    "metaTitle": "Carros usados e seminovos à venda em Faro",
+    "metaDescription": "Pesquise o stock da OTEN MOTORS: carros seminovos e usados em Faro, no Algarve, com fotografias reais. Filtre por marca, preço, quilómetros, ano e combustível.",
+    "eyebrow": "Stock atual",
+    "title": "Veículos disponíveis",
+    "subtitle": "Pesquise por texto ou use os filtros. Todas as viaturas têm fotografias reais.",
+    "searchLabel": "Pesquisar viaturas",
+    "searchPlaceholder": "Ex.: BMW, Série 1, diesel…",
+    "searchButton": "Pesquisar",
+    "clearSearch": "Limpar pesquisa",
+    "filters": "Filtros",
+    "make": "Marca",
+    "model": "Modelo",
+    "fuel": "Combustível",
+    "transmission": "Caixa",
+    "body": "Carroçaria",
+    "priceMax": "Preço até",
+    "kmMax": "Quilómetros até",
+    "yearMin": "Ano a partir de",
+    "any": "Qualquer",
+    "upTo": "Até {value}",
+    "from": "Desde {year}",
+    "sort": "Ordenar",
+    "sortOptions": {
+      "recommended": "Recomendados",
+      "priceAsc": "Preço mais baixo",
+      "priceDesc": "Preço mais alto",
+      "kmAsc": "Menos quilómetros",
+      "yearDesc": "Mais recentes"
+    },
+    "reset": "Limpar filtros",
+    "results": "{count, plural, =0 {Nenhuma viatura} one {# viatura disponível} other {# viaturas disponíveis}}",
+    "noResults": "Não existe nenhum automóvel disponível com os filtros selecionados.",
+    "noResultsHint": "Altere a pesquisa ou limpe os filtros. Também pode pedir-nos uma viatura: procuramos por si.",
+    "suggestions": "O nosso stock disponível: poderá gostar de…",
+    "askUs": "Pedir uma viatura no WhatsApp"
   }
 }

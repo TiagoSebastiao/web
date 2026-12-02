@@ -62,7 +62,7 @@ export function HeroSection() {
 
           <div className="enter mt-9 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-6" style={delay(300)}>
             <Link
-              href="/#veiculos"
+              href="/veiculos"
               className="group inline-flex items-center justify-center gap-3 rounded-full bg-white px-7 py-4 text-sm font-bold uppercase tracking-[0.12em] text-black transition-colors duration-300 hover:bg-primary hover:text-white focus-visible:bg-primary focus-visible:text-white"
             >
               {t("ctaVehicles")}

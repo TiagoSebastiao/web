@@ -14,7 +14,7 @@ export default function NotFound() {
         <h1 className="mt-4 text-3xl font-extrabold text-foreground">{t("title")}</h1>
         <p className="mt-3 text-muted-foreground">{t("text")}</p>
         <Link
-          href="/#veiculos"
+          href="/veiculos"
           className="mt-8 inline-flex h-12 items-center justify-center rounded-md bg-primary px-7 font-bold text-primary-foreground hover:bg-primary/90"
         >
           {t("cta")}

@@ -25,13 +25,13 @@ const montserrat = Montserrat({
  * O resto é desenhado no servidor e não precisa de ir no HTML de cada página.
  * Ao criar um componente cliente com useTranslations("x"), juntar "x" aqui.
  */
-const CLIENT_NAMESPACES = ["nav", "hero", "vehicles", "vehicle", "labels", "finance", "finder", "contact", "cookieBanner"] as const
+const CLIENT_NAMESPACES = ["nav", "hero", "vehicles", "vehicle", "labels", "finance", "finder", "contact", "cookieBanner", "listing"] as const
 
 /**
  * Animação "aparecer ao fazer scroll" (ver app/effects.css). Script mínimo,
  * independente do React: se não correr, o conteúdo aparece normalmente.
  */
-const revealScript = `(function(){var d=document.documentElement;if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches)return;d.classList.add("reveal-ready");var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.setAttribute("data-shown","");io.unobserve(e.target)}})},{rootMargin:"0px 0px -8% 0px",threshold:0.1});function scan(){document.querySelectorAll("[data-reveal]:not([data-observed])").forEach(function(el){el.setAttribute("data-observed","");io.observe(el)})}scan();document.addEventListener("DOMContentLoaded",scan);new MutationObserver(scan).observe(d,{childList:true,subtree:true})})();`
+const revealScript = `(function(){var d=document.documentElement;if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches)return;d.classList.add("reveal-ready");var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.setAttribute("data-shown","");io.unobserve(e.target)}})},{rootMargin:"0px 0px -8% 0px",threshold:0.1});var seen=new WeakSet();function scan(){document.querySelectorAll("[data-reveal]").forEach(function(el){if(!seen.has(el)){seen.add(el);io.observe(el)}})}scan();document.addEventListener("DOMContentLoaded",scan);new MutationObserver(scan).observe(d,{childList:true,subtree:true})})();`
 
 type Props = { children: React.ReactNode; params: Promise<{ locale: string }> }
 

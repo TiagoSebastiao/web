@@ -394,5 +394,42 @@
     "accept": "Aceptar",
     "reject": "Rechazar",
     "settings": "Preferencias de cookies"
+  },
+  "listing": {
+    "metaTitle": "Coches usados y seminuevos en venta en Faro, Algarve",
+    "metaDescription": "Busque en el stock de OTEN MOTORS: coches seminuevos y usados en Faro, Algarve, con fotos reales. Filtre por marca, precio, kilómetros, año y combustible.",
+    "eyebrow": "Stock actual",
+    "title": "Vehículos disponibles",
+    "subtitle": "Busque por texto o use los filtros. Todos los vehículos tienen fotos reales.",
+    "searchLabel": "Buscar vehículos",
+    "searchPlaceholder": "Ej.: BMW, diésel, automático…",
+    "searchButton": "Buscar",
+    "clearSearch": "Borrar búsqueda",
+    "filters": "Filtros",
+    "make": "Marca",
+    "model": "Modelo",
+    "fuel": "Combustible",
+    "transmission": "Cambio",
+    "body": "Carrocería",
+    "priceMax": "Precio hasta",
+    "kmMax": "Kilómetros hasta",
+    "yearMin": "Año desde",
+    "any": "Cualquiera",
+    "upTo": "Hasta {value}",
+    "from": "Desde {year}",
+    "sort": "Ordenar",
+    "sortOptions": {
+      "recommended": "Recomendados",
+      "priceAsc": "Precio más bajo",
+      "priceDesc": "Precio más alto",
+      "kmAsc": "Menos kilómetros",
+      "yearDesc": "Más recientes"
+    },
+    "reset": "Borrar filtros",
+    "results": "{count, plural, =0 {Ningún vehículo} one {# vehículo disponible} other {# vehículos disponibles}}",
+    "noResults": "No hay ningún vehículo disponible con los filtros seleccionados.",
+    "noResultsHint": "Cambie la búsqueda o borre los filtros. También puede pedirnos un coche: lo buscamos por usted.",
+    "suggestions": "Nuestro stock disponible: le puede gustar…",
+    "askUs": "Pedir un coche por WhatsApp"
   }
 }

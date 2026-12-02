@@ -394,5 +394,42 @@
     "accept": "Akzeptieren",
     "reject": "Ablehnen",
     "settings": "Cookie-Einstellungen"
+  },
+  "listing": {
+    "metaTitle": "Gebrauchtwagen und Jahreswagen zu verkaufen in Faro, Algarve",
+    "metaDescription": "Durchsuchen Sie den Bestand von OTEN MOTORS: Jahres- und Gebrauchtwagen in Faro an der Algarve mit echten Fotos. Filtern nach Marke, Preis, Kilometerstand, Baujahr und Kraftstoff.",
+    "eyebrow": "Aktueller Bestand",
+    "title": "Verfügbare Fahrzeuge",
+    "subtitle": "Suchen Sie per Text oder nutzen Sie die Filter. Alle Fahrzeuge mit echten Fotos.",
+    "searchLabel": "Fahrzeuge suchen",
+    "searchPlaceholder": "z. B. BMW, Diesel, Automatik…",
+    "searchButton": "Suchen",
+    "clearSearch": "Suche löschen",
+    "filters": "Filter",
+    "make": "Marke",
+    "model": "Modell",
+    "fuel": "Kraftstoff",
+    "transmission": "Getriebe",
+    "body": "Karosserie",
+    "priceMax": "Preis bis",
+    "kmMax": "Kilometer bis",
+    "yearMin": "Baujahr ab",
+    "any": "Beliebig",
+    "upTo": "Bis {value}",
+    "from": "Ab {year}",
+    "sort": "Sortieren",
+    "sortOptions": {
+      "recommended": "Empfohlen",
+      "priceAsc": "Niedrigster Preis",
+      "priceDesc": "Höchster Preis",
+      "kmAsc": "Wenigste Kilometer",
+      "yearDesc": "Neueste"
+    },
+    "reset": "Filter zurücksetzen",
+    "results": "{count, plural, =0 {Keine Fahrzeuge} one {# Fahrzeug verfügbar} other {# Fahrzeuge verfügbar}}",
+    "noResults": "Mit den gewählten Filtern ist kein Fahrzeug verfügbar.",
+    "noResultsHint": "Ändern Sie die Suche oder setzen Sie die Filter zurück. Sie können uns auch nach einem Auto fragen: Wir suchen es für Sie.",
+    "suggestions": "Unser verfügbarer Bestand: Das könnte Ihnen gefallen…",
+    "askUs": "Auto per WhatsApp anfragen"
   }
 }

@@ -10,12 +10,12 @@ import { WhatsAppIcon } from "@/components/ui/icons"
 import { LanguageSwitcher } from "@/components/layout/language-switcher"
 import { cn } from "@/lib/utils"
 
-/** Links do menu: âncoras da homepage. */
+/** Links do menu: "Veículos" abre a página de pesquisa; os outros são âncoras da homepage. */
 const navItems = [
-  { key: "vehicles", hash: "veiculos" },
-  { key: "tradeIn", hash: "vender" },
-  { key: "about", hash: "sobre-nos" },
-  { key: "contact", hash: "contactos" },
+  { key: "vehicles", href: "/veiculos" },
+  { key: "tradeIn", href: "/#vender" },
+  { key: "about", href: "/#sobre-nos" },
+  { key: "contact", href: "/#contactos" },
 ] as const
 
 export function Header() {
@@ -72,7 +72,7 @@ export function Header() {
           {navItems.map((item) => (
             <Link
               key={item.key}
-              href={`/#${item.hash}`}
+              href={item.href}
               className="relative whitespace-nowrap py-2 text-[13px] font-semibold uppercase tracking-[0.14em] text-white/70 transition-colors after:absolute after:inset-x-0 after:bottom-0 after:h-px after:origin-left after:scale-x-0 after:bg-primary after:transition-transform after:duration-300 hover:text-white hover:after:scale-x-100"
             >
               {t(item.key)}
@@ -116,7 +116,7 @@ export function Header() {
             {navItems.map((item, index) => (
               <Link
                 key={item.key}
-                href={`/#${item.hash}`}
+                href={item.href}
                 onClick={() => setOpen(false)}
                 tabIndex={open ? 0 : -1}
                 style={{ transitionDelay: open ? `${index * 60}ms` : "0ms" }}

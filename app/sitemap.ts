@@ -31,6 +31,7 @@ function guideEntries(): MetadataRoute.Sitemap {
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...entry("/", 1),
+    ...entry("/veiculos", 0.9),
     ...vehicles.filter((v) => v.status !== "sold").flatMap((v) => entry(`/veiculo/${v.id}`, 0.8, v.updatedAt ? new Date(v.updatedAt) : SITE_UPDATED)),
     ...guideEntries(),
     ...entry("/termos", 0.1),

@@ -52,7 +52,7 @@ export function Footer() {
           <div>
             <h2 className="mb-4 text-sm font-bold uppercase tracking-wider text-foreground">{t("explore")}</h2>
             <ul className="space-y-1 text-sm text-muted-foreground">
-              <li><Link href="/#veiculos" className={linkClass}>{tn("vehicles")}</Link></li>
+              <li><Link href="/veiculos" className={linkClass}>{tn("vehicles")}</Link></li>
               <li><Link href="/#vender" className={linkClass}>{tn("tradeIn")}</Link></li>
               <li><Link href="/#sobre-nos" className={linkClass}>{tn("about")}</Link></li>
               {guideLink && (

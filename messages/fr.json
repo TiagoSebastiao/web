@@ -394,5 +394,42 @@
     "accept": "Accepter",
     "reject": "Refuser",
     "settings": "Préférences cookies"
+  },
+  "listing": {
+    "metaTitle": "Voitures d'occasion et quasi neuves à vendre à Faro, Algarve",
+    "metaDescription": "Parcourez le stock d'OTEN MOTORS : voitures d'occasion et quasi neuves à Faro, en Algarve, avec de vraies photos. Filtrez par marque, prix, kilométrage, année et carburant.",
+    "eyebrow": "Stock actuel",
+    "title": "Véhicules disponibles",
+    "subtitle": "Recherchez par texte ou utilisez les filtres. Chaque véhicule a de vraies photos.",
+    "searchLabel": "Rechercher des véhicules",
+    "searchPlaceholder": "Ex. : BMW, diesel, automatique…",
+    "searchButton": "Rechercher",
+    "clearSearch": "Effacer la recherche",
+    "filters": "Filtres",
+    "make": "Marque",
+    "model": "Modèle",
+    "fuel": "Carburant",
+    "transmission": "Boîte",
+    "body": "Carrosserie",
+    "priceMax": "Prix jusqu'à",
+    "kmMax": "Kilométrage jusqu'à",
+    "yearMin": "Année à partir de",
+    "any": "Indifférent",
+    "upTo": "Jusqu'à {value}",
+    "from": "Depuis {year}",
+    "sort": "Trier",
+    "sortOptions": {
+      "recommended": "Recommandés",
+      "priceAsc": "Prix croissant",
+      "priceDesc": "Prix décroissant",
+      "kmAsc": "Kilométrage le plus bas",
+      "yearDesc": "Plus récents"
+    },
+    "reset": "Effacer les filtres",
+    "results": "{count, plural, =0 {Aucun véhicule} one {# véhicule disponible} other {# véhicules disponibles}}",
+    "noResults": "Aucun véhicule n'est disponible avec les filtres sélectionnés.",
+    "noResultsHint": "Modifiez la recherche ou effacez les filtres. Vous pouvez aussi nous demander une voiture : nous la cherchons pour vous.",
+    "suggestions": "Notre stock disponible : vous aimerez peut-être…",
+    "askUs": "Demander une voiture sur WhatsApp"
   }
 }
